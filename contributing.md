@@ -182,6 +182,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Unturned · Updated 2026-12-22 · Shared under the MIT License*
+*Unturned · Updated 2026-12-23 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-22 -->
+<!-- last reviewed 2026-12-23 -->
